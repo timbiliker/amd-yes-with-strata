@@ -1,3 +1,5 @@
+**[English](README.en.md)** | 中文
+
 # AMD YES with Strata
 
 在 **RX 7600 XT（8GB, gfx1102）上跑 Qwen4-35B-A3B 主引擎**，同时用 **Radeon 780M 核显（gfx1103）常驻做图片识别器**——一张卡跑 LLM、另一张卡读图。写这个仓库时（2026-12），在 Strata 上游 issue / GitHub 上没有找到同样的组合记录，算是这套配方的全网首试。
