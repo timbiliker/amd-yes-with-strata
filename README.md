@@ -80,3 +80,7 @@ Strata 升级会覆盖 AppData、components 下的文件和本 run config：
 - [#3555](https://github.com/stratabox/strata/issues/3555)：Windows HIP pinned memory budget / 启动失败一类问题
 - [#7563](https://github.com/stratabox/strata/issues/7563)、docs/IMAGES.md 旧数据：780M 做 vision 的历史慢速记录（另一条 reader 路径，不是本文的 own-tower）
 - #9116（社区数据点）：16GB RX 7600 XT 上 Qwen4 约 91 tok/s —— 8GB + ~24% 专家常驻显存时 55-74 tok/s 属预期范围
+
+## License
+
+[MIT](LICENSE)

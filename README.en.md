@@ -80,3 +80,7 @@ The scripts need no admin rights; the Python compile check uses Strata's bundled
 - [#3555](https://github.com/stratabox/strata/issues/3555): Windows HIP pinned-memory budget / startup failures
 - [#7563](https://github.com/stratabox/strata/issues/7563), old docs/IMAGES.md figures: historical slow 780M vision records (a different reader path, not the own-tower used here)
 - #9116 (community data point): ~91 tok/s for Qwen4 on a 16GB RX 7600 XT — with 8GB and ~24% of experts resident in VRAM, 55-74 tok/s is the expected range
+
+## License
+
+[MIT](LICENSE)
